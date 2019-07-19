@@ -6,5 +6,5 @@ host=muto<br/>
 set=2 0 16<br/>
 \# MP PASSWORD \<password><br/>
 password=998<br/>
-\# MP TIMER<br/>
-interval=300000<br/>
+\# MP TIMER \<second><br/>
+interval=300<br/>
