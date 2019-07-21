@@ -7,4 +7,4 @@ set=2 0 16<br/>
 \# MP PASSWORD \<password><br/>
 password=998<br/>
 \# MP TIMER \<second><br/>
-interval=300<br/>
+sleep=300<br/>
