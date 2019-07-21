@@ -1,4 +1,4 @@
-\# 可选项，当被赋值后，该用户被赋予root权限<br/>
+\# 可选项，用于配置staff，多个用户间用“,”分隔<br/>
 staff=<br/>
 \# MP SET \<teammode> \<scoremode> \<size><br/>
 \# Teammode 0: HeadToHead, 1: TagCoop, 2: TeamVs, 3: TagTeamVs<br/>
