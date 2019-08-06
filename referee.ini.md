@@ -6,5 +6,6 @@ staff=<br/>
 set=2 0 16<br/>
 \# MP PASSWORD \<password><br/>
 password=998<br/>
+\# 每局比赛时间间隔
 \# MP TIMER \<second><br/>
 sleep=300<br/>
